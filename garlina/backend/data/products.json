@@ -1,39 +1,74 @@
 [
   {
     "id": "p1-demo",
-    "name": "Garlina Pink Floral Dress",
-    "description": "Soft cotton floral dress for parties and daily wear.",
-    "price": 2499,
+    "name": "The Rosalie Floral Dress",
+    "description": "A soft, romantic floral dress made for sunny days and special plans.",
+    "price": 2490,
     "category": "Dress",
-    "sizes": [
-      "S",
-      "M",
-      "L"
-    ],
-    "colors": [
-      "Pink",
-      "White"
-    ],
-    "imageUrl": "",
-    "createdAt": "2025-09-01T00:00:00.000Z",
-    "updatedAt": "2025-09-01T00:00:00.000Z"
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Rose", "Ivory", "Sage"],
+    "imageUrl": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=80",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
   },
   {
     "id": "p2-demo",
-    "name": "Garlina Denim Skirt",
-    "description": "Classic denim skirt with comfy elastic waist.",
-    "price": 1899,
+    "name": "Everyday Denim Skirt",
+    "description": "An easy everyday essential with a flattering, relaxed silhouette.",
+    "price": 1690,
     "category": "Skirt",
-    "sizes": [
-      "S",
-      "M",
-      "L"
-    ],
-    "colors": [
-      "Blue"
-    ],
-    "imageUrl": "",
-    "createdAt": "2025-09-01T00:00:00.000Z",
-    "updatedAt": "2025-09-01T00:00:00.000Z"
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Blue", "Black"],
+    "imageUrl": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=700&q=80",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "p3-demo",
+    "name": "Sunday Linen Co-ord",
+    "description": "A breathable matching set for effortless, laid-back styling.",
+    "price": 2890,
+    "category": "Co-ord Set",
+    "sizes": ["S", "M", "L"],
+    "colors": ["Sand", "Olive"],
+    "imageUrl": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "p4-demo",
+    "name": "The Everyday Edit Top",
+    "description": "A versatile wardrobe favourite that pairs beautifully with everything.",
+    "price": 1290,
+    "category": "Top",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["White", "Blush", "Black"],
+    "imageUrl": "https://images.unsplash.com/photo-1551163943-3f6a855d1153?auto=format&fit=crop&w=700&q=80",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "p5-demo",
+    "name": "Mehreen Festive Lehenga",
+    "description": "A festive-inspired look for celebrations, gatherings and memorable moments.",
+    "price": 5990,
+    "category": "Lehenga",
+    "sizes": ["S", "M", "L"],
+    "colors": ["Blush Pink", "Maroon"],
+    "imageUrl": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=700&q=80",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "p6-demo",
+    "name": "The City Muse Dress",
+    "description": "A modern statement piece with a comfortable fit for day-to-evening plans.",
+    "price": 3190,
+    "category": "Dress",
+    "sizes": ["S", "M", "L"],
+    "colors": ["Black", "Chocolate"],
+    "imageUrl": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=80",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
   }
 ]
