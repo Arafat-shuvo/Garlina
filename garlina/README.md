@@ -1,54 +1,51 @@
-# Garlina — Girls' Outfit Store (Full‑Stack Starter)
+# Garlina — Women's Fashion Boutique
 
-An end‑to‑end e‑commerce starter for a boutique called **Garlina** focused on girls' outfits.
-- **Backend:** Node.js + Express, JWT auth, file‑based JSON storage (no DB needed), product CRUD, orders API, image upload.
-- **Frontend:** Vanilla HTML + CSS + JS with React (from CDN) for a smooth SPA, shopping cart, checkout, and basic admin.
+A responsive boutique e-commerce storefront for women's clothing. Garlina features a warm editorial fashion aesthetic, curated product collections, product search and category filters, a shopping bag, and cash-on-delivery checkout.
 
-## Quick Start
+## Storefront features
+- Responsive women's fashion storefront with editorial hero and collection sections.
+- Product cards with category, description, price, size and colour options.
+- Search and category filtering.
+- Shopping bag with quantity controls and item removal.
+- Checkout form and Cash on Delivery demo order flow.
+- Admin login and product management interface.
+- Express API with JSON-file storage for easy local development.
 
-### 1) Requirements
-- Node.js 18+
-- npm 9+
+## Tech stack
+- Frontend: HTML, CSS, vanilla JavaScript.
+- Backend: Node.js, Express.
+- Authentication: JWT and bcrypt.
+- Storage: JSON files (demo / development use).
 
-### 2) Install & Run
+## Run locally
+Requirements: Node.js 18+ and npm 9+.
+
 ```bash
-cd backend
-cp .env.example .env   # update values if you want
+cd garlina/backend
+cp .env.example .env
 npm install
 npm start
 ```
-The server runs at **http://localhost:4000** and serves the frontend from `/frontend` automatically.
 
-### 3) Default Admin
-On first start, the backend will ensure an admin account based on `.env`:
-- **Email:** `admin@garlina.local`
-- **Password:** `garlina123`
+Open **http://localhost:4000**.
 
-Change these in your `.env` file before going to production.
+## Admin
+- Login: http://localhost:4000/login.html
+- Admin panel: http://localhost:4000/admin.html
 
-### 4) Using the App
-- Visit **http://localhost:4000** to browse products.
-- Add items to the cart and place an order (Cash on Delivery demo).
-- Admin routes:
-  - **Login:** http://localhost:4000/login.html
-  - **Admin Panel:** http://localhost:4000/admin.html  (requires login)
-- Upload product images from Admin → "Create Product" (saved to `backend/uploads`).
+The development seed admin credentials are configured in `.env.example`. Change the credentials and JWT secret before any public deployment.
 
-### 5) Project Structure
+## Project structure
 ```
 garlina/
   backend/
-    data/
-      users.json
-      products.json
-      orders.json
-    uploads/              # product images
-    routes/               # API routes
-    middleware/           # auth middleware
+    data/                 # Demo product, order and user JSON files
+    middleware/
+    routes/
+    utils/
     .env.example
     package.json
     server.js
-    db.js
   frontend/
     index.html
     styles.css
@@ -58,16 +55,7 @@ garlina/
     admin.js
 ```
 
-### 6) Notes
-- This uses file‑based JSON storage for simplicity. You can later swap `db.js` for MongoDB or PostgreSQL.
-- JWT tokens expire in 7 days by default.
-- CORS is enabled for local development.
-- Image filenames are sanitized & stored in `/uploads` with unique prefixes.
+## Important production notes
+This repository is a starter/demo store, not a production-ready commerce platform. JSON file storage is not suitable for concurrent production orders; use a database such as PostgreSQL or MongoDB before launch. Configure HTTPS, secure environment variables, strong admin credentials, backups, input validation and an appropriate payment provider before accepting real orders.
 
-### 7) Security Checklist (Production)
-- Set a strong `JWT_SECRET` in `.env`.
-- Change the admin credentials.
-- Put the app behind HTTPS (e.g., Nginx + Certbot).
-- If deploying publicly, use a robust DB instead of JSON files.
-
-
+Product photography currently uses remote Unsplash image URLs. Replace these with licensed product photos before commercial use. Demo prices are illustrative and should be updated by the store owner.
