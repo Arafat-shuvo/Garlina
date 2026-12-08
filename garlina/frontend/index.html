@@ -3,66 +3,92 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Garlina — Girls' Outfit Store</title>
+  <meta name="theme-color" content="#f8f4f0" />
+  <meta name="description" content="Discover thoughtfully curated dresses, ethnic wear and everyday fashion at Garlina." />
+  <title>Garlina — Wear Your Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css" />
-  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
-  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
 </head>
 <body>
+  <div class="announcement">A little something lovely — discover the new season collection</div>
   <nav class="nav">
-    <div class="brand">Garlina</div>
+    <a class="brand" href="/" aria-label="Garlina home">garlina<span>.</span></a>
     <div class="nav-links">
-      <a href="/" class="active">Shop</a>
-      <a href="/login.html">Admin Login</a>
-      <button id="cartBtn">Cart (<span id="cartCount">0</span>)</button>
+      <a href="#shop" class="active">Shop</a>
+      <a href="#story">Our Story</a>
+      <a href="#collections">Collections</a>
+      <a href="/login.html">Admin</a>
     </div>
+    <button id="cartBtn" class="cart-button" aria-label="Open shopping bag">Bag <span id="cartCount">0</span></button>
   </nav>
 
   <header class="hero">
-    <h1>New Arrivals for Girls</h1>
-    <p>Pretty. Comfy. Confident.</p>
+    <div class="hero-copy">
+      <p class="eyebrow">THE NEW SEASON EDIT</p>
+      <h1>Wear your<br><em>own story.</em></h1>
+      <p class="hero-text">Beautiful pieces for every version of you. Find your feel-good fit, from slow mornings to special moments.</p>
+      <a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a>
+      <div class="hero-note"><span>✳</span> Thoughtfully picked. Made to be loved.</div>
+    </div>
+    <div class="hero-image" role="img" aria-label="Fashion editorial featuring a summer outfit">
+      <div class="image-tag">A softer kind<br>of statement.</div>
+    </div>
+    <div class="hero-side-label">GARLINA — CLOTHING & LIFESTYLE</div>
   </header>
 
   <main>
-    <section class="filters">
-      <select id="categoryFilter">
-        <option value="">All Categories</option>
-        <option>Dress</option>
-        <option>Top</option>
-        <option>Skirt</option>
-        <option>Lehenga</option>
-      </select>
-      <input id="searchInput" placeholder="Search products..." />
+    <section class="category-strip" id="collections">
+      <a href="#shop" data-category-link=""> <span>✳</span> All pieces</a>
+      <a href="#shop" data-category-link="Dress">Dresses</a>
+      <a href="#shop" data-category-link="Top">Tops & shirts</a>
+      <a href="#shop" data-category-link="Skirt">Skirts</a>
+      <a href="#shop" data-category-link="Lehenga">Ethnic edit</a>
+      <a href="#shop" data-category-link="Co-ord Set">Co-ord sets</a>
     </section>
 
-    <section id="productGrid" class="grid"></section>
-
-    <section id="checkout" class="checkout hidden">
-      <h2>Checkout</h2>
-      <form id="checkoutForm">
-        <label>Name <input name="name" required /></label>
-        <label>Email <input type="email" name="email" /></label>
-        <label>Phone <input name="phone" required /></label>
-        <label>Address <textarea name="address" required></textarea></label>
-        <label>Note <textarea name="note" placeholder="Any special instruction?"></textarea></label>
-        <button type="submit">Place Order (COD)</button>
-        <button type="button" id="cancelCheckout">Cancel</button>
-      </form>
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">CURATED FOR YOU</p><h2>Find your <em>favourite.</em></h2></div>
+        <p class="section-intro">Easy silhouettes, lovely details and pieces you'll reach for again and again.</p>
+      </div>
+      <div class="filters">
+        <label class="search-box"><span>⌕</span><input id="searchInput" placeholder="Search your next favourite..." aria-label="Search products" /></label>
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="">All categories</option><option>Dress</option><option>Top</option><option>Skirt</option><option>Lehenga</option><option>Co-ord Set</option>
+        </select>
+      </div>
+      <div id="productGrid" class="grid" aria-live="polite"><p class="loading">Curating something lovely for you...</p></div>
     </section>
+
+    <section class="story-section" id="story">
+      <div class="story-photo"></div>
+      <div class="story-copy"><p class="eyebrow">A NOTE FROM GARLINA</p><h2>Style is personal.<br><em>Make it yours.</em></h2><p>We believe getting dressed should feel like a little act of joy. Garlina brings together wearable favourites, thoughtful details and effortless style for your everyday and beyond.</p><a href="#shop" class="text-link">Find your next favourite <span>→</span></a></div>
+    </section>
+    <section class="newsletter"><p class="eyebrow">A LITTLE LOVE IN YOUR INBOX</p><h2>Stay in the <em>loop.</em></h2><p>New drops, style notes and lovely little updates.</p><a class="button button-light" href="mailto:hello@garlina.com">Say hello <span>↗</span></a></section>
   </main>
 
-  <div id="cartDrawer" class="drawer hidden">
-    <div class="drawer-header">
-      <h3>Your Cart</h3>
-      <button id="closeCart">×</button>
-    </div>
-    <div id="cartItems"></div>
-    <div class="drawer-footer">
-      <div>Total: <span id="cartTotal">0</span> BDT</div>
-      <button id="goCheckout">Checkout</button>
-    </div>
-  </div>
+  <footer class="footer"><a class="brand" href="/">garlina<span>.</span></a><p>Wear your own story.</p><div><a href="#shop">Shop</a><a href="/login.html">Admin</a></div><small>© <span id="year"></span> Garlina. Made with love.</small></footer>
 
+  <section id="checkout" class="checkout hidden">
+    <div class="checkout-heading"><p class="eyebrow">ALMOST YOURS</p><h2>Complete your <em>order.</em></h2></div>
+    <form id="checkoutForm">
+      <label>Full name<input name="name" autocomplete="name" required /></label>
+      <label>Email address<input type="email" name="email" autocomplete="email" /></label>
+      <label>Phone number<input name="phone" autocomplete="tel" required /></label>
+      <label>Delivery address<textarea name="address" autocomplete="street-address" required></textarea></label>
+      <label>Order note <textarea name="note" placeholder="Any special instruction?"></textarea></label>
+      <div class="checkout-actions"><button class="button button-dark" type="submit">Place order · Cash on delivery</button><button type="button" id="cancelCheckout" class="text-link">Back to shopping</button></div>
+    </form>
+  </section>
+
+  <div id="cartBackdrop" class="backdrop hidden"></div>
+  <aside id="cartDrawer" class="drawer hidden" aria-label="Shopping bag">
+    <div class="drawer-header"><div><p class="eyebrow">YOUR SELECTION</p><h3>Your bag <span id="cartCountDrawer">0</span></h3></div><button id="closeCart" class="close-button" aria-label="Close bag">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="drawer-footer"><div class="total-line">Subtotal <strong><span id="cartTotal">0</span> BDT</strong></div><button id="goCheckout" class="button button-dark full-button">Continue to checkout <span>→</span></button><p>Delivery charges may apply.</p></div>
+  </aside>
   <script src="/app.js"></script>
 </body>
 </html>
