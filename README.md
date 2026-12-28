@@ -59,3 +59,11 @@ garlina/
 This repository is a starter/demo store, not a production-ready commerce platform. JSON file storage is not suitable for concurrent production orders; use a database such as PostgreSQL or MongoDB before launch. Configure HTTPS, secure environment variables, strong admin credentials, backups, input validation and an appropriate payment provider before accepting real orders.
 
 Product photography currently uses remote Unsplash image URLs. Replace these with licensed product photos before commercial use. Demo prices are illustrative and should be updated by the store owner.
+
+---
+
+## 💖 Support My Work
+
+If you find this project helpful, consider supporting my work on Patreon.
+
+[![Support me on Patreon](https://img.shields.io/badge/Support%20me%20on-Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/ArafatShuvo)
